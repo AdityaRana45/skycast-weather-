@@ -2,6 +2,13 @@
 
 A modern, beginner-friendly weather & air-quality forecast web app built with **PHP**, **HTML5**, **CSS3**, **Bootstrap 5**, **Chart.js**, and **Leaflet**, powered by **100% free APIs with zero API keys required**.
 
+## Screenshots
+### Welcome Page (`index.php`)
+![Welcome Page](Screenshot_1.png)
+
+### Live Weather & AQI Dashboard (`weather.php`)
+![Weather Dashboard](Screenshot_2.png)
+
 ## Features
 - **Dynamic City Detection:** Auto-detects the visitor's city via IP on load, plus **My Location (GPS)**, live autocomplete search, quick world city chips, and click-anywhere map lookup.
 - **Cartoon Weather Animations & Sky Themes:** Cute animated cartoon weather characters and dynamic sky effects (sunbeams, drifting clouds, raindrops, lightning flashes, snowflakes, and starry night skies).
